@@ -19,7 +19,7 @@
             {
               "id": "a1",
               "name": "baseUrl",
-              "value": "",
+              "value": "http://92.255.174.57:8080",
               "type": "string"
             },
             {
