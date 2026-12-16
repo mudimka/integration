@@ -89,7 +89,7 @@ n8n откроется на http://localhost:5678, PostgreSQL на `localhost:54
    - Docker: host `postgres`, database `spares`, user `app`, password `app`, port `5432`.
    - Без Docker: host `localhost`, database `spares`, ваш пользователь и пароль, port `5432`.
 2. Создайте workflow и выберите **Import from file** → `n8n-workflow-spares-sync.json`.
-3. В узле **Config** укажите `baseUrl` (адрес сервера) и впишите свои логин и пароль. **Не коммитьте их в репозиторий**: перед экспортом workflow верните плейсхолдеры.
+3. В узле **Config** укажите `baseUrl` (адрес сервера) и впишите свои логин и пароль. 
 4. В узлах **Create Table**, **Upsert Spares**, **Mark Missing Inactive** и **Select All** выберите созданную Postgres-credential.
 5. Нажмите **Execute workflow**. Результат смотрите в выводе последнего узла.
 
@@ -98,7 +98,6 @@ n8n откроется на http://localhost:5678, PostgreSQL на `localhost:54
 SELECT count(*) FROM spares;
 SELECT count(*) FROM spares WHERE is_active = false;
 ```
-Оценку можно посмотреть в Swagger UI: `GET /students/{studentId}/results`.
 
 ## Типичные проблемы
 
